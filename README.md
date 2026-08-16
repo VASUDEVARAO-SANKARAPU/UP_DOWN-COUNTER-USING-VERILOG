@@ -10,7 +10,8 @@ The overall operation is simply:
 
 Reset → Count Up → Count Down → Count Up → Reset → Stop.
 
-             The counter operates on every positive edge of the clock. When Reset is high, the counter is immediately set to 0000. When reset is inactive, the UpDown input determines the direction of counting. 
+
+The counter operates on every positive edge of the clock. When Reset is high, the counter is immediately set to 0000. When reset is inactive, the UpDown input determines the direction of counting. 
 
 When UpDown = 1, the counter works in up-counting mode. The count increases by one on every positive clock edge. When the counter reaches its maximum value FFFF (65535), the next count rolls over to 0000. 
 
